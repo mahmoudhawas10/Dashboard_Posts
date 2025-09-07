@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dashboard</title>
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+  </div>
+  <div id="mainContent" style="display:none;">
+    <nav>
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="users.html">👤 Users</a>
+      <a href="posts.html">📝 Posts</a>
+      <button id="darkModeBtn">🌙 Dark Mode</button>
+    </nav>
+
+    <div class="dashboard">
+      <h1>Welcome to Dashboard</h1>
+    </div>
+  </div>
+  <div class="container mt-5">
+  <h2 class="text-center mb-4">📊 Dashboard Overview</h2>
+
+  <!-- Cards -->
+  <div class="row text-center mb-4">
+    <div class="col-md-4">
+      <div class="card shadow p-3">
+        <h4>👤 Users</h4>
+        <p id="usersCount">0</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow p-3">
+        <h4>📝 Posts</h4>
+        <p id="postsCount">0</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow p-3">
+        <h4>⭐ Favorites</h4>
+        <p id="favoritesCount">0</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chart -->
+  <canvas id="usersChart" height="120"></canvas>
+</div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
